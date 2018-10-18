@@ -17,6 +17,8 @@ The Java class needs to inherit the ```AbstractEntity``` class and be annotated 
 @Entity
 @Table(name="table_name")
 public class ClassName extends AbstractEntity {
+
+}
 ```
 The value of the "name" parameter in the ```@Table``` annotation is the table name that class will map to.
 
