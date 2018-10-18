@@ -35,8 +35,9 @@ You can see that field needs to annotated by ```@Id``` and ```@GeneratedValue```
 
 ### Type Mapping
 There is the mapping relationship between the field types in Java and the column types in MySQL:
+
 | Java Type  | Column Type |
-| ------------- | ------------- |
+| --- | --- |
 | String  | varchar(255) |
 | int, Integer  | int |
 | double, Double | double |
