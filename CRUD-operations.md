@@ -28,7 +28,7 @@ When you constructing an ```EntityQuery``` object, you need to specify which typ
 ```java
 EntityQuery<Student> q2 = new EntityQuery<>(Student.class);
 ```
-Based on the ```Class``` object you passed to the construtor of ```EntityQuery```, the program will know which type of entity you want to retrieve.
+Based on the ```Class``` object you passed to the constructor of ```EntityQuery```, the program will know which type of entity you want to retrieve.
 
 #### Add the criteria
 This part is more like to define the where clause. In this project, the where clause is represented as one ```Expression``` object and you need construct and pass it 
