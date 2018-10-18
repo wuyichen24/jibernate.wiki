@@ -31,9 +31,21 @@ EntityQuery<Student> q2 = new EntityQuery<>(Student.class);
 Based on the ```Class``` object you passed to the constructor of ```EntityQuery```, the program will know which type of entity you want to retrieve.
 
 #### Add the criteria
-This part is more like to define the where clause. In this project, the where clause is represented as one ```Expression``` object and you need construct and pass it 
+This part is similar to define a where clause. In this project, the where clause is represented as one ```Expression``` object. You need to construct and pass it to ```setCriteria()``` function, like:
+```java
+Expression e = new Expression("firstName", Expression.EQUAL, "John");
+query.setCriteria(e)
+```
+For more details about Expression, please check (Expression).
 
 #### Execute the query
+For executing a query, just pass the ```EntityQuery``` object you created and pass it to ```MysqlEntityManagerDao.read()``` function. This function will return a list of objects based on your query, like
+```java
+EntityQuery<Student> query = new EntityQuery<>(Student.class);
+// build the query
+List<Student> studentList = dao.read(query);
+```
+If there is no result matched to your query, this ```read()``` funciton will return an empty list.
 
 #### More options for query
 
