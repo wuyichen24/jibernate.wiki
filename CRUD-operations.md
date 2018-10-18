@@ -36,7 +36,7 @@ This part is similar to define a where clause. In this project, the where clause
 Expression e = new Expression("firstName", Expression.EQUAL, "John");
 query.setCriteria(e)
 ```
-For more details about Expression, please check (Expression).
+There are more details about Expression.
 
 #### Execute the query
 For executing a query, just pass the ```EntityQuery``` object you created and pass it to ```MysqlEntityManagerDao.read()``` function. This function will return a list of objects based on your query, like
@@ -45,10 +45,14 @@ EntityQuery<Student> query = new EntityQuery<>(Student.class);
 // build the query
 List<Student> studentList = dao.read(query);
 ```
-If there is no result matched to your query, this ```read()``` funciton will return an empty list.
+If there is no result matched to your query, this ```read()``` function will return an empty list.
 
 #### More options for query
-
+There are more options you can customize your query
+- Sort results.
+- Limit the number of results.
+- Ignore the number of results at the beginning.
+- Turn on/off case-sensitive matching.
 
 
 
