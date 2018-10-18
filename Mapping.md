@@ -25,5 +25,21 @@ Normal fields will be annotated by ```@Column``` with the "name" parameter, the 
 ```java
 @Column(name="column_name") private String fieldName;
 ```
+In the Java class, you also need to add a field which maps to the primary key of that table, like
+```java
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+@Column(name="id") private Long id;
+```
+You can see that field needs to annotated by ```@Id``` and ```@GeneratedValue```, and also the type of that field should be ```Long```.
 
 ### Type Mapping
+There is the mapping relationship between the field types in Java and the column types in MySQL:
+| Java Type  | Column Type |
+| ------------- | ------------- |
+| String  | varchar(255) |
+| int, Integer  | int |
+| double, Double | double |
+| long, Long | bigint(20) |
+| Date | datetime|
+| boolean, Boolean | tinyint(1) |
