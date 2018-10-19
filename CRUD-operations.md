@@ -21,7 +21,7 @@ List<Student> studentList = new ArrayList<>();
 dao.write(studentList);
 ```
 ### Read (Query)
-For querying, you need to build a ```EntityQuery``` object and pass it to ```MysqlEntityManagerDao.write()``` function.
+For querying, you need to build a ```EntityQuery``` object and pass it to ```MysqlEntityManagerDao.read()``` function.
 
 #### Specify the entity
 When you constructing an ```EntityQuery``` object, you need to specify which type of records you want to retrieve, like
