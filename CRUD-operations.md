@@ -54,7 +54,39 @@ There are more options you can customize your query
 - Ignore the number of results at the beginning.
 - Turn on/off case-sensitive matching.
 
+#### Sort Results
+You can sort the results based on one or more columns.
+If you want to sort on one column, you can call ```sort()``` function, like
+```java
+query.sort(new Sort("field_name"));
+```
+For the above function, if you don't specify ascending or not, it will use the default order which is ascending. 
 
+You can also specify the sorting order explicitly, like
+```java
+query.sort(new Sort("field_name", true));  // ascending
+query.sort(new Sort("field_name", false)); // descending
+```
+For the above functions, the boolean parameter is to specify the sorting order is ascending or not.
+
+You can also sort the results by the certain format, like
+```java
+query.sort("field_name+");  // ascending
+query.sort("field_name-");  // descending
+```
+The format is the field name combining with "+" or "-", "+" means ascending order and "-" means descending order.
+
+In this way, you can sort the results on multiple columns, like
+```java
+query.sort("field_name+", "field_name2-", "field_name3+", "field_name4-");
+```
+For sorting on multiple columns, the sorting priority is based on the order of fields.
+
+#### Limit Results
+
+#### Ignore Results at the Beginning
+
+#### Case-sensitive Matching
 
 ### Update
 ### Delete
