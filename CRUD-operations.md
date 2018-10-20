@@ -83,6 +83,11 @@ query.sort("field_name+", "field_name2-", "field_name3+", "field_name4-");
 For sorting on multiple columns, the sorting priority is based on the order of fields.
 
 #### Limit Results
+You can limit the number of records in your result list, like
+```java
+query.setLimit(20);    // only return 20 records
+```
+The value for the limit should be greater than 0, otherwise this method will throw an exception.
 
 #### Ignore Results at the Beginning
 
