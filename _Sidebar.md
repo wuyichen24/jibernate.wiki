@@ -3,8 +3,8 @@
 - [Build Connection](https://github.com/wuyichen24/jibernate/wiki/Build-Connection)
 - [Mapping](https://github.com/wuyichen24/jibernate/wiki/Mapping)
 - [CRUD Operations](https://github.com/wuyichen24/jibernate/wiki/CRUD-Operations)
-   - [Create]()
-   - [Read]()
-   - [Update]()
-   - [Delete]()
+   - [Create (Insert)](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert))
+   - [Read (Query)](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert))
+   - [Update](https://github.com/wuyichen24/jibernate/wiki/Update)
+   - [Delete](https://github.com/wuyichen24/jibernate/wiki/Delete)
    
