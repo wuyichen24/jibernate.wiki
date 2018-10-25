@@ -91,8 +91,18 @@ query.setLimit(20);    // only return 20 records
 The value for the limit should be greater than 0, otherwise this method will throw an exception.
 
 #### Ignore Results at the Beginning
+If you want to ignore the first N records from the matched results, you can call
+```java
+query.setOffset(N);
+```
+N should be an integer number greater than or equal to 0.
 
 #### Case-sensitive Matching
+If you want to use non case-sensitive matching for your query, you can call
+```java
+query.setCaseSensitive(false);
+```
+By default, string matching is case-sensitive.
 
 ### Update
 ### Delete
