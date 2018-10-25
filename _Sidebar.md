@@ -4,7 +4,7 @@
 - [Mapping](https://github.com/wuyichen24/jibernate/wiki/Mapping)
 - [CRUD Operations](https://github.com/wuyichen24/jibernate/wiki/CRUD-Operations)
    - [Create (Insert)](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert))
-   - [Read (Query)](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert))
+   - [Read (Query)](https://github.com/wuyichen24/jibernate/wiki/Read-(Query))
    - [Update](https://github.com/wuyichen24/jibernate/wiki/Update)
    - [Delete](https://github.com/wuyichen24/jibernate/wiki/Delete)
    
