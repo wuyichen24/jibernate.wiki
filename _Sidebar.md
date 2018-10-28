@@ -10,7 +10,7 @@
       - [Specify the entity](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#specify-the-entity)
       - [Add the criteria](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#add-the-criteria)
       - [Execute the query](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#execute-the-query)
-      - [More options for query](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#more-options-for-query)
+      - [More options](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#more-options-for-query)
          - [Sort Results](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#sort-results)
          - [Limit Results](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#limit-results)
          - [Ignore Results at the Beginning](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#ignore-results-at-the-beginning)
