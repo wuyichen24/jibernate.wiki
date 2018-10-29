@@ -36,3 +36,13 @@ So any sub-expression or operator can be retrieved by specifying the expression 
 Expr = [ExprA, ExprB, ExprC, ExprD]
 ```
 So ```getSubExpression(0)``` will return ```ExprA```, ```getSubExpression(1)``` will return ```ExprB```, ```getSubExpression(2)``` will return ```ExprC``` and so forth. Also ```getOperator(0, SIDE_RIGHT)``` will return ```Optr1``` and ```getOperator(2, SIDE_LEFT)``` will return ```Optr2``` and so forth.
+
+#### More useful methods for compound expressions
+| (public) Method | Description |
+| ------------- | ------------- |
+| ```boolean isCompound()```  | Check an expression is a simple or compound. |
+| ```int getNumberOfSubExpression()```  | Get the number of the sub-expressions. |
+| ```Expression getSubExpression(int index)``` | Get the sub-expression by expression index. |
+| ```String getOperator(int index)``` | Get the operator on the left side of the sub-expression specified by expression index. |
+| ```String getOperator(int index, int side)``` | Get the operator on the left or right side of the sub-expression specified by expression index. |
+| ```Expression findSubExpression(String subject)``` | Find the sub-expression by subject. |
