@@ -40,9 +40,9 @@ So ```getSubExpression(0)``` will return ```ExprA```, ```getSubExpression(1)``` 
 #### More useful methods for compound expressions
 | (public) Method | Description |
 | ------------- | ------------- |
-| ```boolean isCompound()``` | Check an expression is a simple or compound. |
-| ```int getNumberOfSubExpression()```  | Get the number of the sub-expressions. |
-| ```Expression getSubExpression(int index)``` | Get the sub-expression by expression index. |
-| ```String getOperator(int index)``` | Get the operator on the left side of the sub-expression specified by expression index. |
-| ```String getOperator(int index, int side)``` | Get the operator on the left or right side of the sub-expression specified by expression index. |
-| ```Expression findSubExpression(String subject)``` | Find the sub-expression by subject. |
+| ```isCompound()``` | Check an expression is a simple or compound. |
+| ```getNumberOfSubExpression()```  | Get the number of the sub-expressions. |
+| ```getSubExpression(int index)``` | Get the sub-expression by expression index. |
+| ```getOperator(int index)``` | Get the operator on the left side of the sub-expression specified by expression index. |
+| ```getOperator(int index, int side)``` | Get the operator on the left or right side of the sub-expression specified by expression index. |
+| ```findSubExpression(String subject)``` | Find the sub-expression by subject. |
