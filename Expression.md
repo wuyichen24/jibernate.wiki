@@ -18,6 +18,7 @@ Please note that
 - Subject is the field name in Java entity class, not the column name in the table that entity class mapped to.
 - Operator should be one of the defined operators in the Expression.
 
+---
 ### Compound Expression
 Two or more expressions can be combined as a compound expression by AND operator or OR operator. In the code, you can call ```Expression.and()``` method or ```Expression.or()``` method for building a compound expression, like 
 ```java
