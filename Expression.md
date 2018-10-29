@@ -35,26 +35,3 @@ So any sub-expression or operator can be retrieved by specifying the expression 
 Expr = [ExprA, ExprB, ExprC, ExprD]
 ```
 So ```getSubExpression(0)``` will return ```ExprA```, ```getSubExpression(1)``` will return ```ExprB```, ```getSubExpression(2)``` will return ```ExprC``` and so forth. Also ```getOperator(0, SIDE_RIGHT)``` will return ```Optr1``` and ```getOperator(2, SIDE_LEFT)``` will return ```Optr2``` and so forth.
-
-
-### Available Operators
-
-#### EQUAL
-
-#### NOT_EQUAL
-
-#### GREATER_THAN
-
-#### LESS_THAN
-
-#### GREATER_THAN_EQUAL
-
-#### LESS_THAN_EQUAL
-
-#### STARTS_WITH
-
-#### ENDS_WITH
-
-#### CONTAINS
-
-#### IN
