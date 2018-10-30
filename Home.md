@@ -38,3 +38,27 @@ EntityQuery<Student> query = new EntityQuery<Student>(Student.class);
 query.setCriteria(new Expression("firstName", Expression.EQUAL, "John"));
 List<Student> studentList = dao.read(query);
 ```
+## Table of Contents
+- [Overview](https://github.com/wuyichen24/jibernate/wiki)
+- [Getting Started](https://github.com/wuyichen24/jibernate/wiki/Getting-Started)
+- [Build Connection](https://github.com/wuyichen24/jibernate/wiki/Build-Connection)
+- [Mapping](https://github.com/wuyichen24/jibernate/wiki/Mapping)
+- [CRUD Operations](https://github.com/wuyichen24/jibernate/wiki/CRUD-Operations)
+   - [Create (Insert)](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert))
+      - [Insert One Object](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert)#insert-one-object)
+      - [Insert a List of Objects](https://github.com/wuyichen24/jibernate/wiki/Create-(Insert)#insert-a-list-of-objects)
+   - [Read (Query)](https://github.com/wuyichen24/jibernate/wiki/Read-(Query))
+      - [Specify the Entity](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#specify-the-entity)
+      - [Add the Criteria](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#add-the-criteria)
+      - [Execute the Query](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#execute-the-query)
+      - [More options](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#more-options-for-query)
+         - [Sort Results](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#sort-results)
+         - [Limit Results](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#limit-results)
+         - [Ignore Results at the Beginning](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#ignore-results-at-the-beginning)
+         - [Case-sensitive Matching](https://github.com/wuyichen24/jibernate/wiki/Read-(Query)#case-sensitive-matching)
+   - [Update](https://github.com/wuyichen24/jibernate/wiki/Update)
+   - [Delete](https://github.com/wuyichen24/jibernate/wiki/Delete)
+- [Expression](https://github.com/wuyichen24/jibernate/wiki/Expression)
+   - [Simple Expression](https://github.com/wuyichen24/jibernate/wiki/Expression#simple-expression)
+   - [Compound Expression](https://github.com/wuyichen24/jibernate/wiki/Expression#compound-expression)
+   - [Available Operators](https://github.com/wuyichen24/jibernate/wiki/Available-Operators)
