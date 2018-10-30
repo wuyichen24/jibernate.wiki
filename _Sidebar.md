@@ -22,5 +22,5 @@
    - [Compound Expression](https://github.com/wuyichen24/jibernate/wiki/Expression#compound-expression)
    - [Available Operators](https://github.com/wuyichen24/jibernate/wiki/Available-Operators)
    - [Complement](https://github.com/wuyichen24/jibernate/wiki/Complement-and-Priority#complement)
-   - [Priority](https://github.com/wuyichen24/jibernate/wiki/Complement-and-Priority#priority
+   - [Priority](https://github.com/wuyichen24/jibernate/wiki/Complement-and-Priority#priority)
    
