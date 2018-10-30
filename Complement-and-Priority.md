@@ -20,6 +20,7 @@ If you want to distribute the complement into sub-expressions, this operations w
 !(P + Q) <==> !P * !Q
 ```
 (* is AND, + is OR)
+
 ---
 ### Priority
 In boolean algebra, AND operator has higher priority than OR operator, like
