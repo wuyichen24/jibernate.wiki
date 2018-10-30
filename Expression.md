@@ -37,7 +37,7 @@ Expr = [ExprA, ExprB, ExprC, ExprD]
 ```
 So ```getSubExpression(0)``` will return ```ExprA```, ```getSubExpression(1)``` will return ```ExprB```, ```getSubExpression(2)``` will return ```ExprC``` and so forth. Also ```getOperator(0, SIDE_RIGHT)``` will return ```Optr1``` and ```getOperator(2, SIDE_LEFT)``` will return ```Optr2``` and so forth.
 
-#### More useful methods for compound expressions
+#### Other useful methods for compound expressions
 | (public) Method | Description |
 | ------------- | ------------- |
 | ```isCompound()``` | Check an expression is a simple or compound. |
